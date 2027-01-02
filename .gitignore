@@ -1,0 +1,14 @@
+# Environment & credentials
+.env
+.env.*
+*.pem
+*.key
+*credentials*.json
+*serviceAccount*.json
+*service-account*.json
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
